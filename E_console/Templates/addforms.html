@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block content %}
+   <h2> Add Ecommerce Info</h2>
+       <div class="container">
+       <form action="" method="post" enctype="multipart/form-data">
+       {% csrf_token %}
+          {{ form }}
+        <input type="submit" name="submit">
+         
+       </form>
+<!-- <div>
+     <input type="submit" name="submit">
+</div> -->
+   </div>
+
+{% endblock %}
